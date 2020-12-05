@@ -3,5 +3,8 @@ Welcome to the zst_online_server wiki!
 # INSTAlL
 ```
 git clone 
-yum install -y mysql-community-devel
+pip3 install pipenv
+yum install -y mysql-community-devel python3-devel
+pipenv install
+
 ```
